@@ -1,60 +1,62 @@
-# Rock Paper Scissors Game 🎮
+# Rock Paper Scissors Game
 
-A simple and interactive Rock Paper Scissors game developed using HTML, CSS and JavaScript.
+A simple Rock Paper Scissors game built using HTML, CSS and JavaScript. The player competes against the computer by choosing one of three options: Rock, Paper or Scissors.
 
-## 🚀 Live Demo
+I built this project to practise JavaScript fundamentals, especially DOM manipulation, event handling, conditional statements and random number generation.
 
-[Play the Game](https://ramcharannaik28.github.io/rock-paper-scissors-game/)
+## About the Game
 
-## 📌 About the Project
+The game allows the player to select an option, while the computer randomly generates its own choice. The program then compares both choices and decides the result.
 
-This project is a browser-based game where users play Rock Paper Scissors against the computer. The computer randomly selects its choice, and the game determines the winner based on the traditional rules.
+The scores are updated after each round, and the result is displayed on the screen.
 
-## ✨ Features
+## Features
 
-- Three choices: Rock, Paper and Scissors.
-- Random computer selection.
-- Automatic winner detection.
-- Live score updates.
-- Draw detection.
-- Interactive click events.
+- Play against the computer.
+- Computer generates a random choice for every round.
+- Displays whether the player wins, loses or draws.
+- Keeps track of both player and computer scores.
+- Updates the game result dynamically without refreshing the page.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
-- HTML5
-- CSS3
-- JavaScript
+- HTML – to create the structure of the game.
+- CSS – to style the game interface.
+- JavaScript – to handle game logic and user interactions.
 
-## 🎯 Game Rules
+## Project Files
 
-- Rock beats Scissors.
-- Scissors beats Paper.
-- Paper beats Rock.
+- `index.html` – Main structure of the game.
+- `styles.css` – Styling and layout.
+- `script.js` – Game logic and functionality.
 
-## 💻 How to Run
+## How to Play
 
-1. Clone this repository.
-2. Open the project folder.
-3. Open `index.html` in your browser.
-4. Select Rock, Paper or Scissors to play.
+1. Open the game using the live demo.
+2. Choose Rock, Paper or Scissors.
+3. The computer makes its choice automatically.
+4. The result and scores are displayed on the screen.
+5. Continue playing and try to beat the computer.
 
-## 📂 Project Structure
+## Run Locally
 
-```text
-rock-paper-scissors-game/
-│
-├── index.html
-├── styles.css
-├── script.js
-└── README.md
+Clone the repository:
+
+```bash
+git clone https://github.com/ramcharannaik28/rock-paper-scissors-game.git
 ```
 
-## 👨‍💻 Author
+Open the project folder and run `index.html` in your browser.
 
-**N. RAM CHARAN NAIK**
+## Live Demo
 
-Computer Science & Engineering Student
+[Play Rock Paper Scissors](https://ramcharannaik28.github.io/rock-paper-scissors-game/)
 
-## 📄 License
+## Author
 
-This project is open-source and available for learning and educational purposes.
+**N. Ram Charan Naik**
+
+B.Tech Computer Science and Engineering  
+NIT Andhra Pradesh
+
+[GitHub](https://github.com/ramcharannaik28) · [LinkedIn](https://www.linkedin.com/in/nenavath-ram-charan-naik-4b0745453)
