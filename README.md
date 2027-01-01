@@ -4,7 +4,7 @@ A simple and interactive Rock Paper Scissors game developed using HTML, CSS and 
 
 ## 🚀 Live Demo
 
-[Play the Game]()
+[Play the Game](https://ramcharannaik28.github.io/rock-paper-scissors-game/)
 
 ## 📌 About the Project
 
